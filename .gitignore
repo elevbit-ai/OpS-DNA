@@ -9,6 +9,8 @@ venv/
 # PyInstaller
 build/
 *.spec.bak
+# onedir residual (mantemos só dist/*.exe one-file)
+dist/OpS DNA/
 
 # OS / IDE
 .DS_Store
