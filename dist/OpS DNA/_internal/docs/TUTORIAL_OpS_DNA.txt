@@ -1,0 +1,63 @@
+================================================================================
+  OpS DNA v1.0 — Tutorial
+  by Joaquim Pedro de Morais Filho · USAcomment.com
+================================================================================
+
+1) O QUE É
+   Editor / visualizador educacional de sequência de DNA humano com:
+   - bases A, T, C, G (cores)
+   - complemento e reverso-complemento
+   - GC% / AT% e Tm oligo aproximada
+   - transcrição (DNA → mRNA, T→U)
+   - tradução (código genético padrão até STOP)
+   - busca de ORFs
+   - loci demo (HBB, LCT, ACTN3, MC1R, FOXP2)
+   - hélice 3D (Three.js)
+   - export PDF e JSON
+
+2) COMO ABRIR
+   A) Navegador: abra  ops-dna-build\app\index.html
+   B) Site:      ops-dna-build\website\index.html
+   C) EXE:       ops-dna-build\dist\OpS DNA.exe
+                 (ou Desktop\OpS DNA.exe após build)
+
+3) FLUXO RÁPIDO
+   1. Escolha um LOCUS (ex.: HBB).
+   2. Escolha VARIANT: wild-type ou mutant (SNP demo).
+   3. Observe a sequência colorida e a hélice.
+   4. Clique em uma base para ver posição e complemento.
+   5. Use "Flip SNP demo" para inverter o SNP educacional.
+   6. Veja mRNA e proteína no painel direito.
+   7. Exporte PDF ou JSON.
+
+4) FERRAMENTAS
+   Complemento     → fita complementar Watson–Crick
+   Rev-comp        → reverso-complemento (como em primers)
+   Mutação ~3%     → SNPs aleatórios (~3% das bases)
+   Inserir ATG     → indel (+frameshift possível)
+   Deletar 3 nt    → deleção de um códon
+   Colar DNA       → limpa caracteres inválidos e aplica
+
+5) O QUE É CIENTÍFICO vs EDUCACIONAL
+   Científico (regras reais):
+     - pares A-T / C-G
+     - tabela de códons padrão
+     - GC content
+     - conceitos de ORF, missense, nonsense, silent
+   Educacional / ilustrativo:
+     - fragmentos curtos dos genes (não o genoma inteiro)
+     - Tm* aproximada
+     - visual 3D simplificado
+     - "variante mutante" de demo
+
+6) LIMITES ÉTICOS
+   - Não use para diagnóstico médico.
+   - Não afirme ancestralidade racial a partir desta UI.
+   - Não projete engenharia de organismos reais a partir do app.
+
+7) SUPORTE / MARCA
+   Autor : Joaquim Pedro de Morais Filho
+   Site  : https://USAcomment.com
+   Produto: OpS DNA (ecossistema OpS)
+
+================================================================================

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpS DNA — Joaquim Pedro de Morais Filho · USAcomment.com</title>
+  <link rel="icon" href="icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <style>
+    :root { --c:#00f3ff; --bg:#050508; --p:#ff0055; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Rajdhani, system-ui, sans-serif;
+      background: radial-gradient(ellipse at top, #0a1520 0%, var(--bg) 55%);
+      color: #e8eef8;
+      min-height: 100vh;
+    }
+    header {
+      display: flex; align-items: center; gap: 16px;
+      padding: 28px clamp(16px,4vw,48px);
+      border-bottom: 1px solid rgba(0,243,255,.2);
+    }
+    header img { width: 64px; height: 64px; border-radius: 14px; box-shadow: 0 0 24px rgba(0,243,255,.35); }
+    h1 { margin: 0; color: var(--c); letter-spacing: 3px; text-transform: uppercase; }
+    .sub { color: #8a93a8; font-size: .9rem; }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px 80px; }
+    .hero {
+      border: 1px solid rgba(0,243,255,.2);
+      background: rgba(10,14,22,.7);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 28px;
+    }
+    .hero p { line-height: 1.55; color: #c5cddc; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 14px; }
+    .card {
+      border: 1px solid rgba(0,243,255,.15);
+      border-radius: 12px;
+      padding: 16px;
+      background: rgba(0,0,0,.35);
+    }
+    .card h3 { margin: 0 0 8px; color: var(--c); text-transform: uppercase; font-size: .95rem; letter-spacing: 1px; }
+    .card p { margin: 0; font-size: .9rem; color: #aab3c4; line-height: 1.4; }
+    a.btn {
+      display: inline-block;
+      margin-top: 18px;
+      margin-right: 10px;
+      padding: 12px 18px;
+      border: 1px solid var(--c);
+      color: var(--c);
+      text-decoration: none;
+      text-transform: uppercase;
+      font-family: "Share Tech Mono", monospace;
+      border-radius: 8px;
+    }
+    a.btn:hover { background: var(--c); color: #000; }
+    a.btn.alt { border-color: var(--p); color: var(--p); }
+    a.btn.alt:hover { background: var(--p); color: #fff; }
+    footer {
+      text-align: center; color: #666; font-size: .85rem;
+      padding: 24px; border-top: 1px solid #1a2030;
+    }
+    footer a { color: var(--p); }
+    code { color: #9adbb8; font-family: "Share Tech Mono", monospace; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="OpS DNA" />
+    <div>
+      <h1>OpS DNA</h1>
+      <div class="sub">Editor de sequência de DNA humano · base científica real · v1.0</div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <p>
+        <strong>OpS DNA</strong> é um laboratório genômico educacional do ecossistema <strong>OpS</strong>,
+        criado por <strong>Joaquim Pedro de Morais Filho</strong> (<a href="https://USAcomment.com" style="color:#ff0055">USAcomment.com</a>).
+        Visualize uma hélice 3D, edite bases A/T/C/G, calcule GC%, transcreva para mRNA, traduza proteínas com o código genético padrão
+        e explore loci humanos ilustrativos (HBB, LCT, ACTN3, MC1R, FOXP2).
+      </p>
+      <a class="btn" href="../app/index.html">Abrir app no navegador</a>
+      <a class="btn alt" href="../docs/TUTORIAL_OpS_DNA.txt">Tutorial</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Ciência real</h3>
+        <p>Pares Watson–Crick, código de códons NCBI, ORFs, composição GC/AT, reverso-complemento, indels e SNPs educacionais.</p>
+      </div>
+      <div class="card">
+        <h3>Loci demo</h3>
+        <p>HBB (falciforme rs334), LCT/lactase, ACTN3 R577X, MC1R pigmentação, FOXP2 linguagem — fragmentos ilustrativos.</p>
+      </div>
+      <div class="card">
+        <h3>Export</h3>
+        <p>Relatório PDF e JSON com sequência, composição e proteína traduzida. Assinatura OpS DNA / USAcomment.com.</p>
+      </div>
+      <div class="card">
+        <h3>Desktop</h3>
+        <p>Pacote Windows: <code>OpS DNA.exe</code> (pywebview) + pasta <code>app/</code> offline-friendly com CDNs.</p>
+      </div>
+    </div>
+
+    <section class="hero" style="margin-top:28px">
+      <h3 style="color:var(--c);margin-top:0;text-transform:uppercase;letter-spacing:2px">Aviso ético</h3>
+      <p>
+        Ferramenta de <strong>ensino e demonstração</strong>. Não substitui laboratório clínico, aconselhamento genético nem pesquisa
+        com genomas reais de pacientes. Não promove eugenia, discriminação ou engenharia de organismos reais.
+      </p>
+    </section>
+  </main>
+  <footer>
+    © 2026 Joaquim Pedro de Morais Filho · <a href="https://USAcomment.com">USAcomment.com</a> · OpS Ecosystem
+  </footer>
+</body>
+</html>
